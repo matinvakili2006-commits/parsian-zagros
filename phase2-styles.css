@@ -1,12 +1,29 @@
-/* Styles dedicated to athlete management; main design tokens live in styles.css. */
+/* Athlete management styles for PARSIAN ZAGROS */
+.page-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:4px 0 16px}
+.page-toolbar .eyebrow{color:var(--cyan);font-size:10px;font-weight:800;margin:0 0 7px}
+.section-title{font-size:24px;margin:0;font-weight:900}
 .athlete-tools{display:flex;gap:10px;min-height:auto;margin-bottom:12px;padding:12px}
+.athlete-tools input,.athlete-tools select{min-width:0;min-height:43px;padding:10px 12px;border:1px solid #38383e;background:#0b0b0e;color:#fff;border-radius:7px;font:12px Tahoma,Arial,sans-serif}
 .athlete-tools input{flex:2}
 .athlete-tools select{flex:1}
-.athlete-tools .filter-control{background:#0b0b0e;border:1px solid #38383e;color:white;border-radius:7px;padding:10px 12px;font:12px Tahoma,Arial,sans-serif}
 .athlete-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.athlete-card{min-width:0}
-.athlete-card h3{overflow-wrap:anywhere}
-.athlete-card-top{align-items:flex-start}
-.athlete-meta{line-height:1.9}
-.weekly-number{display:inline-block;color:var(--orange);font-size:27px;margin-left:5px}
-@media(max-width:680px){.athlete-tools{flex-direction:column}.athlete-tools .filter-control{width:100%;flex:auto}.athlete-list{grid-template-columns:1fr}}
+.athlete-card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:15px}
+.athlete-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.athlete-card h3{margin:0 0 5px;font-size:15px;overflow-wrap:anywhere}
+.athlete-card p{margin:0;color:var(--muted);font-size:11px}
+.athlete-meta{display:grid;gap:4px;margin-top:12px;color:#c7c7ce;font-size:10px;line-height:1.9;overflow-wrap:anywhere}
+.athlete-card-actions{display:flex;justify-content:flex-start;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:11px;margin-top:12px}
+.athlete-card-actions .btn{min-height:36px;padding:8px 12px}
+.status-tag{font-size:10px;font-weight:800;border-radius:20px;padding:5px 9px;white-space:nowrap}
+.status-tag.is-active{background:#12352c;color:var(--success)}
+.status-tag.is-inactive{background:#34343a;color:#c2c2ca}
+.empty-state{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+.field.full{grid-column:1/-1}
+@media(max-width:680px){
+ .page-toolbar{align-items:stretch;flex-direction:column}
+ .page-toolbar>.btn{width:100%}
+ .athlete-tools{flex-direction:column}
+ .athlete-tools input,.athlete-tools select{width:100%;flex:auto}
+ .athlete-list{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+}
