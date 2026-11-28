@@ -1,11 +1,14 @@
 {
-  "name": "PARSIAN ZAGROS Training Management System",
-  "short_name": "PARSIAN ZAGROS",
+  "name": "سامانه مدیریت باشگاه پارسیان زاگرس",
+  "short_name": "پارسیان زاگرس",
+  "lang": "fa",
+  "dir": "rtl",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
-  "description": "Offline-first athletic training management system",
+  "description": "سامانه مدیریت ورزشکاران و برنامه‌های تمرینی باشگاه پارسیان زاگرس",
   "icons": [
     {
       "src": "icon.svg",
