@@ -1,50 +1,291 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090b"><meta name="description" content="PARSIAN ZAGROS Training Management System">
-  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css"><title>PARSIAN ZAGROS | Training Management</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="PARSIAN ZAGROS Club — training management dashboard">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PARSIAN ZAGROS">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+
+  <title>PARSIAN ZAGROS | Training Management</title>
+  <style>
+    /* Keep hidden elements hidden even when the application stylesheet is updated. */
+    [hidden] { display: none !important; }
+    .skip-link {
+      position: fixed;
+      top: 8px;
+      left: 8px;
+      z-index: 1000;
+      padding: 10px 14px;
+      transform: translateY(-160%);
+      border-radius: 6px;
+      background: #ff5a00;
+      color: #fff;
+      font: 700 14px Arial, sans-serif;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid #16c7df;
+      outline-offset: 3px;
+    }
+    @supports (padding: max(0px)) {
+      .sidebar {
+        padding-top: max(24px, env(safe-area-inset-top));
+        padding-bottom: max(24px, env(safe-area-inset-bottom));
+      }
+      .topbar {
+        padding-left: max(15px, env(safe-area-inset-left));
+        padding-right: max(15px, env(safe-area-inset-right));
+      }
+      .content {
+        padding-bottom: max(20px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
   <div class="app-shell">
-    <aside class="sidebar">
-      <div class="brand"><img src="icon.svg" alt=""><div><b>PARSIAN <em>ZAGROS</em></b><small>TRAINING SYSTEM</small></div></div>
-      <nav id="sideNav">
-        <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
-        <button class="nav-item" data-page="training">▣ <span>Training Plans</span></button>
-        <button class="nav-item" data-page="calendar">▦ <span>Training Calendar</span></button>
-        <button class="nav-item" data-page="exercises">⌁ <span>Exercise Library</span></button>
-        <button class="nav-item" data-page="athletes">♟ <span>Athletes</span></button>
-        <button class="nav-item" data-page="performance">↗ <span>Performance Records</span></button>
-        <button class="nav-item" data-page="attendance">✓ <span>Attendance</span></button>
-        <button class="nav-item" data-page="media">▧ <span>Media Library</span></button>
-        <button class="nav-item" data-page="poster">▤ <span>Poster Studio</span></button>
-        <button class="nav-item" data-page="reports">⇩ <span>Reports & Export</span></button>
-        <button class="nav-item" data-page="settings">⚙ <span>Settings & Backup</span></button>
+    <aside class="sidebar" id="sidebar" aria-label="Main sidebar">
+      <div class="brand">
+        <img src="./icon.svg" alt="" width="43" height="43">
+        <div>
+          <b>PARSIAN <em>ZAGROS</em></b>
+          <small>TRAINING SYSTEM</small>
+        </div>
+      </div>
+
+      <nav id="sideNav" aria-label="Main navigation">
+        <button class="nav-item active" type="button" data-page="dashboard" aria-current="page">
+          <span aria-hidden="true">▦</span><span>Dashboard</span>
+        </button>
+        <button class="nav-item" type="button" data-page="training">
+          <span aria-hidden="true">▣</span><span>Training Plans</span>
+        </button>
+        <button class="nav-item" type="button" data-page="calendar">
+          <span aria-hidden="true">▦</span><span>Training Calendar</span>
+        </button>
+        <button class="nav-item" type="button" data-page="exercises">
+          <span aria-hidden="true">⌁</span><span>Exercise Library</span>
+        </button>
+        <button class="nav-item" type="button" data-page="athletes">
+          <span aria-hidden="true">♟</span><span>Athletes</span>
+        </button>
+        <button class="nav-item" type="button" data-page="performance">
+          <span aria-hidden="true">↗</span><span>Performance Records</span>
+        </button>
+        <button class="nav-item" type="button" data-page="attendance">
+          <span aria-hidden="true">✓</span><span>Attendance</span>
+        </button>
+        <button class="nav-item" type="button" data-page="media">
+          <span aria-hidden="true">▧</span><span>Media Library</span>
+        </button>
+        <button class="nav-item" type="button" data-page="poster">
+          <span aria-hidden="true">▤</span><span>Poster Studio</span>
+        </button>
+        <button class="nav-item" type="button" data-page="reports">
+          <span aria-hidden="true">⇩</span><span>Reports &amp; Export</span>
+        </button>
+        <button class="nav-item" type="button" data-page="settings">
+          <span aria-hidden="true">⚙</span><span>Settings &amp; Backup</span>
+        </button>
       </nav>
-      <div class="side-foot">OFFLINE FIRST <span>●</span></div>
+
+      <div class="side-foot">OFFLINE FIRST <span aria-hidden="true">●</span></div>
     </aside>
-    <main class="main">
-      <header class="topbar"><button id="menuToggle" class="icon-btn" aria-label="Open menu">☰</button><div><small>PARSIAN ZAGROS CLUB</small><h1 id="pageTitle">DASHBOARD</h1></div><div class="top-actions"><span class="offline-pill"><i></i><b id="connectionText">LOCAL MODE</b></span><div class="avatar">PZ</div></div></header>
-      <section id="pageContent" class="content">
-        <div class="welcome"><div><p class="eyebrow">TRAINING MANAGEMENT SYSTEM</p><h2>BUILD <span>STRONGER.</span><br>MOVE FORWARD.</h2><p class="muted">Your club operations, training plans and athlete data — in one place.</p></div><div class="welcome-mark">PZ<span>///</span></div></div>
-        <div class="stats-grid">
-          <article class="stat-card"><small>TOTAL ATHLETES</small><strong id="athleteCount">0</strong><span>Registered profiles</span></article>
-          <article class="stat-card"><small>TRAINING PLANS</small><strong id="planCount">0</strong><span>Saved sessions</span></article>
-          <article class="stat-card"><small>THIS WEEK</small><strong id="weekCount">0</strong><span>Scheduled sessions</span></article>
-          <article class="stat-card"><small>PERFORMANCE RECORDS</small><strong id="recordCount">0</strong><span>Saved records</span></article>
+
+    <main class="main" id="mainContent" tabindex="-1">
+      <header class="topbar">
+        <button
+          id="menuToggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        >☰</button>
+
+        <div>
+          <small>PARSIAN ZAGROS CLUB</small>
+          <h1 id="pageTitle">DASHBOARD</h1>
         </div>
+
+        <div class="top-actions">
+          <span class="offline-pill" title="Your records are stored in this browser">
+            <i aria-hidden="true"></i>
+            <b id="connectionText" aria-live="polite">LOCAL MODE</b>
+          </span>
+          <div class="avatar" role="img" aria-label="PARSIAN ZAGROS">PZ</div>
+        </div>
+      </header>
+
+      <section id="pageContent" class="content" aria-labelledby="pageTitle">
+        <div class="welcome">
+          <div>
+            <p class="eyebrow">TRAINING MANAGEMENT SYSTEM</p>
+            <h2>BUILD <span>STRONGER.</span><br>MOVE FORWARD.</h2>
+            <p class="muted">Your club operations, training plans and athlete data — in one place.</p>
+          </div>
+          <div class="welcome-mark" aria-hidden="true">PZ<span>///</span></div>
+        </div>
+
+        <div class="stats-grid" aria-label="Club statistics">
+          <article class="stat-card">
+            <small>TOTAL ATHLETES</small>
+            <strong id="athleteCount">0</strong>
+            <span>Registered profiles</span>
+          </article>
+          <article class="stat-card">
+            <small>TRAINING PLANS</small>
+            <strong id="planCount">0</strong>
+            <span>Saved sessions</span>
+          </article>
+          <article class="stat-card">
+            <small>THIS WEEK</small>
+            <strong id="weekCount">0</strong>
+            <span>Scheduled sessions</span>
+          </article>
+          <article class="stat-card">
+            <small>PERFORMANCE RECORDS</small>
+            <strong id="recordCount">0</strong>
+            <span>Saved records</span>
+          </article>
+        </div>
+
         <div class="dashboard-grid">
-          <section class="panel"><div class="panel-head"><div><p class="eyebrow">SCHEDULE</p><h3>Upcoming Training</h3></div><button class="text-btn" data-go="training">VIEW ALL ↗</button></div><div id="upcomingList" class="empty-state">No training sessions yet.<br><span>Create your first training plan to get started.</span></div></section>
-          <section class="panel"><div class="panel-head"><div><p class="eyebrow">SHORTCUTS</p><h3>Quick Actions</h3></div></div><div class="quick-grid"><button data-action="training"><b>＋</b><span>Create Training Plan</span></button><button data-action="athlete"><b>＋</b><span>Add New Athlete</span></button><button data-action="attendance"><b>✓</b><span>Take Attendance</span></button><button data-action="record"><b>↗</b><span>Add Performance Record</span></button><button data-action="poster"><b>▤</b><span>Design Poster</span></button></div></section>
-          <section class="panel"><div class="panel-head"><div><p class="eyebrow">ACTIVITY</p><h3>Recent Activities</h3></div></div><div id="activityList" class="empty-state">Your recent actions will appear here.</div></section>
-          <section class="panel"><div class="panel-head"><div><p class="eyebrow">WEEKLY SNAPSHOT</p><h3>Weekly Overview</h3></div></div><div id="weeklyOverview" class="week-bars"><span>No sessions scheduled</span></div></section>
+          <section class="panel" aria-labelledby="upcomingHeading">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">SCHEDULE</p>
+                <h3 id="upcomingHeading">Upcoming Training</h3>
+              </div>
+              <button class="text-btn" type="button" data-go="training">VIEW ALL ↗</button>
+            </div>
+            <div id="upcomingList" class="empty-state" aria-live="polite">
+              No training sessions yet.<br>
+              <span>Create your first training plan to get started.</span>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="quickActionsHeading">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">SHORTCUTS</p>
+                <h3 id="quickActionsHeading">Quick Actions</h3>
+              </div>
+            </div>
+            <div class="quick-grid">
+              <button type="button" data-action="training"><b aria-hidden="true">＋</b><span>Create Training Plan</span></button>
+              <button type="button" data-action="athlete"><b aria-hidden="true">＋</b><span>Add New Athlete</span></button>
+              <button type="button" data-action="attendance"><b aria-hidden="true">✓</b><span>Take Attendance</span></button>
+              <button type="button" data-action="record"><b aria-hidden="true">↗</b><span>Add Performance Record</span></button>
+              <button type="button" data-action="poster"><b aria-hidden="true">▤</b><span>Design Poster</span></button>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="activityHeading">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">ACTIVITY</p>
+                <h3 id="activityHeading">Recent Activities</h3>
+              </div>
+            </div>
+            <div id="activityList" class="empty-state" aria-live="polite">Your recent actions will appear here.</div>
+          </section>
+
+          <section class="panel" aria-labelledby="weeklyHeading">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">WEEKLY SNAPSHOT</p>
+                <h3 id="weeklyHeading">Weekly Overview</h3>
+              </div>
+            </div>
+            <div id="weeklyOverview" class="week-bars" aria-live="polite">
+              <span>No sessions scheduled</span>
+            </div>
+          </section>
         </div>
-        <footer>PARSIAN ZAGROS CLUB <span>TRAIN WITH PURPOSE · VERSION 1.0</span></footer>
+
+        <footer>
+          PARSIAN ZAGROS CLUB
+          <span>TRAIN WITH PURPOSE · VERSION 1.0</span>
+        </footer>
       </section>
     </main>
   </div>
-  <div id="modalLayer" class="modal-layer" hidden><div class="modal"><div class="modal-head"><h3 id="modalTitle">New item</h3><button id="modalClose" class="icon-btn">✕</button></div><form id="quickForm"><div id="formFields"></div><div class="form-actions"><button type="button" class="btn secondary" id="cancelBtn">CANCEL</button><button type="submit" class="btn primary">SAVE</button></div></form></div></div>
-  <script src="app.js"></script>
-</body></html>
+
+  <div id="modalLayer" class="modal-layer" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">New item</h3>
+        <button id="modalClose" class="icon-btn" type="button" aria-label="Close dialog">✕</button>
+      </div>
+      <form id="quickForm">
+        <div id="formFields"></div>
+        <div class="form-actions">
+          <button type="button" class="btn secondary" id="cancelBtn">CANCEL</button>
+          <button type="submit" class="btn primary">SAVE</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <noscript>
+    <p style="margin:16px;padding:14px;background:#21150f;color:#fff;border-radius:8px;">
+      JavaScript is required to use the PARSIAN ZAGROS Training Management System.
+    </p>
+  </noscript>
+
+  <script src="./app.js" defer></script>
+  <script>
+    // Keep the mobile menu's accessibility state in sync with the existing app controls.
+    document.addEventListener('DOMContentLoaded', function () {
+      const menuButton = document.getElementById('menuToggle');
+      const sidebar = document.getElementById('sidebar');
+      if (!menuButton || !sidebar) return;
+
+      function syncMenuState() {
+        const isOpen = sidebar.classList.contains('open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+      }
+
+      menuButton.addEventListener('click', syncMenuState);
+      document.querySelectorAll('.nav-item').forEach(function (item) {
+        item.addEventListener('click', function () {
+          syncMenuState();
+          document.querySelectorAll('.nav-item').forEach(function (navItem) {
+            if (navItem.classList.contains('active')) {
+              navItem.setAttribute('aria-current', 'page');
+            } else {
+              navItem.removeAttribute('aria-current');
+            }
+          });
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && sidebar.classList.contains('open')) {
+          sidebar.classList.remove('open');
+          syncMenuState();
+          menuButton.focus();
+        }
+        if (event.key === 'Escape') {
+          const modalLayer = document.getElementById('modalLayer');
+          const closeButton = document.getElementById('modalClose');
+          if (modalLayer && !modalLayer.hidden && closeButton) closeButton.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
