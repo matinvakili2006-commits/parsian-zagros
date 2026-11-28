@@ -14,10 +14,10 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./phase2-styles.css">
 
   <title>PARSIAN ZAGROS | Training Management</title>
   <style>
-    /* Keep hidden elements hidden even when the application stylesheet is updated. */
     [hidden] { display: none !important; }
     .skip-link {
       position: fixed;
@@ -247,7 +247,6 @@
 
   <script src="./app.js" defer></script>
   <script>
-    // Keep the mobile menu's accessibility state in sync with the existing app controls.
     document.addEventListener('DOMContentLoaded', function () {
       const menuButton = document.getElementById('menuToggle');
       const sidebar = document.getElementById('sidebar');
