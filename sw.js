@@ -1,5 +1,5 @@
 
-const CACHE='pz-phase2-v2';
+const CACHE='pz-english-jalali-v3';
 
 const ASSETS=[
   './',

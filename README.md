@@ -1,22 +1,19 @@
-# PARSIAN ZAGROS — Phase 1
+# PARSIAN ZAGROS Club Manager
 
-## Included
-- Responsive mobile-first dashboard
-- Black / orange / white / cyan visual system
-- Offline-first local database using IndexedDB
-- PWA manifest and service worker
-- Initial forms: create training plan, add athlete, add performance record
-- Dashboard counts, upcoming sessions and recent activity
-- Navigation structure for all planned modules
+A mobile-first, offline-capable club management application.
 
-## Run locally
-A PWA service worker requires localhost or HTTPS. On a computer with Python installed:
-1. Extract the ZIP.
-2. Open a terminal in this folder.
-3. Run: `python -m http.server 8000`
-4. Open `http://localhost:8000` in Chrome or Edge.
+## Current features
+- Dashboard with athlete, training-plan and performance-record counts
+- Athlete profile creation, search, editing and deletion
+- Local browser storage using IndexedDB
+- English user interface
+- Manually entered Jalali dates in `YYYY/MM/DD` format
 
-For iPhone installation, publish the folder to an HTTPS host, open the URL in Safari, tap Share, then Add to Home Screen.
+## Data and compatibility
+The application keeps the existing IndexedDB database name (`parsian-zagros-db`), database version (`1`) and object stores. Existing local data is not intentionally deleted or reset.
 
 ## Important
-Data is stored in this browser on this device. Clearing browser/site data can erase it. Backup and restore UI is scheduled for a later phase; until then, do not use this as the only copy of important club records. The Google Fonts import is optional; the system fonts remain available offline.
+Most sections are still placeholders and are not yet operational. Do not enter important operational data into unfinished sections. Data is stored locally in the browser and does not automatically sync between devices.
+
+## Deploy
+Publish the repository root using GitHub Pages.

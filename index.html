@@ -1,53 +1,53 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#09090b">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="سامانه مدیریت تمرین و ورزشکاران باشگاه پارسیان زاگرس">
+  <meta name="description" content="PARSIAN ZAGROS athlete and training management system">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="پارسیان زاگرس">
+  <meta name="apple-mobile-web-app-title" content="PARSIAN ZAGROS">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./phase2-styles.css">
-  <title>پارسیان زاگرس | مدیریت باشگاه</title>
+  <title>PARSIAN ZAGROS | Club Management</title>
 </head>
 <body>
-  <a class="skip-link" href="#mainContent">رفتن به محتوای اصلی</a>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
   <div class="app-shell">
-    <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
       <div class="brand">
         <img src="./icon.svg" alt="" width="43" height="43">
-        <div><b>PARSIAN <em>ZAGROS</em></b><small>سامانه مدیریت باشگاه</small></div>
+        <div><b>PARSIAN <em>ZAGROS</em></b><small>Club Management System</small></div>
       </div>
-      <nav id="sideNav" aria-label="صفحات برنامه">
-        <button class="nav-item active" type="button" data-page="dashboard" aria-current="page"><span aria-hidden="true">▦</span><span>داشبورد</span></button>
-        <button class="nav-item" type="button" data-page="athletes"><span aria-hidden="true">♟</span><span>ورزشکاران</span></button>
-        <button class="nav-item" type="button" data-page="training"><span aria-hidden="true">▣</span><span>برنامه‌های تمرینی</span></button>
-        <button class="nav-item" type="button" data-page="calendar"><span aria-hidden="true">▦</span><span>تقویم تمرین</span></button>
-        <button class="nav-item" type="button" data-page="performance"><span aria-hidden="true">↗</span><span>رکوردها و عملکرد</span></button>
-        <button class="nav-item" type="button" data-page="attendance"><span aria-hidden="true">✓</span><span>حضور و غیاب</span></button>
-        <button class="nav-item" type="button" data-page="exercises"><span aria-hidden="true">⌁</span><span>کتابخانه تمرین</span></button>
-        <button class="nav-item" type="button" data-page="media"><span aria-hidden="true">▧</span><span>رسانه‌ها</span></button>
-        <button class="nav-item" type="button" data-page="poster"><span aria-hidden="true">▤</span><span>طراحی پوستر</span></button>
-        <button class="nav-item" type="button" data-page="content"><span aria-hidden="true">✎</span><span>دستیار تولید محتوا</span></button>
-        <button class="nav-item" type="button" data-page="reports"><span aria-hidden="true">⇩</span><span>گزارش‌ها و خروجی</span></button>
-        <button class="nav-item" type="button" data-page="settings"><span aria-hidden="true">⚙</span><span>تنظیمات و پشتیبان‌گیری</span></button>
+      <nav id="sideNav" aria-label="App pages">
+        <button class="nav-item active" type="button" data-page="dashboard" aria-current="page"><span aria-hidden="true">▦</span><span>Dashboard</span></button>
+        <button class="nav-item" type="button" data-page="athletes"><span aria-hidden="true">♟</span><span>Athletes</span></button>
+        <button class="nav-item" type="button" data-page="training"><span aria-hidden="true">▣</span><span>Training Plans</span></button>
+        <button class="nav-item" type="button" data-page="calendar"><span aria-hidden="true">▦</span><span>Training Calendar</span></button>
+        <button class="nav-item" type="button" data-page="performance"><span aria-hidden="true">↗</span><span>Performance Records</span></button>
+        <button class="nav-item" type="button" data-page="attendance"><span aria-hidden="true">✓</span><span>Attendance</span></button>
+        <button class="nav-item" type="button" data-page="exercises"><span aria-hidden="true">⌁</span><span>Exercise Library</span></button>
+        <button class="nav-item" type="button" data-page="media"><span aria-hidden="true">▧</span><span>Media Library</span></button>
+        <button class="nav-item" type="button" data-page="poster"><span aria-hidden="true">▤</span><span>Poster Studio</span></button>
+        <button class="nav-item" type="button" data-page="content"><span aria-hidden="true">✎</span><span>Content Assistant</span></button>
+        <button class="nav-item" type="button" data-page="reports"><span aria-hidden="true">⇩</span><span>Reports & Export</span></button>
+        <button class="nav-item" type="button" data-page="settings"><span aria-hidden="true">⚙</span><span>Settings & Backup</span></button>
       </nav>
-      <div class="side-foot">اولویت با اطلاعات محلی <span aria-hidden="true">●</span></div>
+      <div class="side-foot">Your data stays on this device <span aria-hidden="true">●</span></div>
     </aside>
 
     <main class="main" id="mainContent" tabindex="-1">
       <header class="topbar">
-        <button id="menuToggle" class="icon-btn" type="button" aria-label="باز کردن منو" aria-controls="sidebar" aria-expanded="false">☰</button>
-        <div class="topbar-heading"><small>باشگاه قایقرانی پارسیان زاگرس</small><h1 id="pageTitle">داشبورد</h1></div>
+        <button id="menuToggle" class="icon-btn" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div class="topbar-heading"><small>PARSIAN ZAGROS Paddling Club</small><h1 id="pageTitle">Dashboard</h1></div>
         <div class="top-actions">
-          <span class="offline-pill" title="اطلاعات در حافظه همین مرورگر ذخیره می‌شود"><i aria-hidden="true"></i><b id="connectionText" aria-live="polite">حالت محلی</b></span>
-          <div class="avatar" role="img" aria-label="پارسیان زاگرس">PZ</div>
+          <span class="offline-pill" title="Data is stored in this browser on this device"><i aria-hidden="true"></i><b id="connectionText" aria-live="polite">Local mode</b></span>
+          <div class="avatar" role="img" aria-label="PARSIAN ZAGROS">PZ</div>
         </div>
       </header>
 
@@ -57,20 +57,20 @@
 
   <div id="modalLayer" class="modal-layer" hidden>
     <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-head"><h2 id="modalTitle">ثبت اطلاعات</h2><button id="modalClose" class="icon-btn" type="button" aria-label="بستن پنجره">✕</button></div>
+      <div class="modal-head"><h2 id="modalTitle">Enter Information</h2><button id="modalClose" class="icon-btn" type="button" aria-label="Close dialog">✕</button></div>
       <form id="quickForm" novalidate>
         <div id="formFields" class="form-fields"></div>
         <p id="formMessage" class="form-message" role="alert" hidden></p>
         <div class="form-actions">
-          <button type="button" class="btn secondary" id="cancelBtn">انصراف</button>
-          <button type="submit" class="btn primary" id="saveBtn">ذخیره اطلاعات</button>
+          <button type="button" class="btn secondary" id="cancelBtn">Cancel</button>
+          <button type="submit" class="btn primary" id="saveBtn">Save Information</button>
         </div>
       </form>
     </section>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-  <noscript><p class="noscript">برای استفاده از سامانه، JavaScript مرورگر باید فعال باشد.</p></noscript>
+  <noscript><p class="noscript">JavaScript must be enabled to use this application.</p></noscript>
   <script src="./app.js" defer></script>
 </body>
 </html>

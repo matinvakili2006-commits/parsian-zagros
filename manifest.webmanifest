@@ -1,14 +1,14 @@
 {
-  "name": "سامانه مدیریت باشگاه پارسیان زاگرس",
-  "short_name": "پارسیان زاگرس",
-  "lang": "fa",
-  "dir": "rtl",
+  "name": "PARSIAN ZAGROS Club Manager",
+  "short_name": "PARSIAN ZAGROS",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
-  "description": "سامانه مدیریت ورزشکاران و برنامه‌های تمرینی باشگاه پارسیان زاگرس",
+  "description": "Athlete profiles and training management for PARSIAN ZAGROS Paddling Club.",
   "icons": [
     {
       "src": "icon.svg",
