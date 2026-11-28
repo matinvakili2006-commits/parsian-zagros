@@ -1,0 +1,17 @@
+{
+  "name": "PARSIAN ZAGROS Training Management System",
+  "short_name": "PARSIAN ZAGROS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "description": "Offline-first athletic training management system",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
